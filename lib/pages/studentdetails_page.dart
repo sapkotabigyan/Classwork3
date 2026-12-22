@@ -8,7 +8,10 @@ class StudentDetailsPage extends StatefulWidget {
 }
 
 class _StudentDetailsPageState extends State<StudentDetailsPage> {
-  final List<String> students = ['Student Name: Bigyan', 'Student Name: Student 2'];
+  final List<String> students = [
+    'Student Name: Bigyan Sapkota',
+    'Student Name: Student 2',
+  ];
 
   void deleteStudent(int index) {
     showDialog<void>(
